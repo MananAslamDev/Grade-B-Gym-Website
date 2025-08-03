@@ -1,4 +1,4 @@
-
+import { motion, AnimatePresence } from "framer-motion";
 import { Navigation } from "@/components/Navigation";
 import { Hero } from "@/components/Hero";
 import { About } from "@/components/About";
@@ -8,7 +8,14 @@ import { CTA } from "@/components/CTA";
 
 const Index = () => {
   return (
-    <div className="min-h-screen bg-background">
+    <AnimatePresence>
+      <motion.div
+        className="min-h-screen bg-background"
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        exit={{ opacity: 0 }}
+        transition={{ duration: 0.6 }}
+      >
         <Navigation />
         
         <main>
@@ -32,7 +39,8 @@ const Index = () => {
             <CTA />
           </section>
         </main>
-    </div>
+      </motion.div>
+    </AnimatePresence>
   );
 };
 
