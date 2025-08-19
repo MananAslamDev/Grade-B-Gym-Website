@@ -104,7 +104,7 @@ export function Services() {
                       </motion.li>
                     ))}
                   </ul>
-                  <Button variant="outline" className="w-full group-hover:border-primary group-hover:text-primary transition-colors">
+                  <Button variant="outline" className="w-full group-hover:border-white group-hover:text-white transition-colors">
                     Learn More
                   </Button>
                 </CardContent>

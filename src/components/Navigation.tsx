@@ -80,9 +80,6 @@ export function Navigation() {
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, delay: 0.3 }}
           >
-            <Button variant="ghost" className="hover:text-primary">
-              Sign In
-            </Button>
             <Button variant="hero">
               Join Now
             </Button>
@@ -136,9 +133,6 @@ export function Navigation() {
               </motion.a>
             ))}
             <div className="flex flex-col space-y-3 pt-4 border-t border-border/20">
-              <Button variant="ghost" className="justify-start">
-                Sign In
-              </Button>
               <Button variant="hero">
                 Join Now
               </Button>
